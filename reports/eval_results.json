@@ -1,0 +1,1241 @@
+[
+  {
+    "section": "retrieval",
+    "id": "q1",
+    "pass": true,
+    "top": [
+      "hr-leave-policy > Annual Leave (1.000)",
+      "hr-leave-policy > Sick Leave (0.996)",
+      "all-employee-handbook > 7. Learning and Development > 7.2 Learning Days (0.986)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q1",
+    "pass": true,
+    "answer": "Full-time employees receive 24 days of paid annual leave per calendar year. Up to 5 unused days can be carried over to the next year and must be used by 31 March, after which they expire. [1]\nEmployees receive 12 days of paid sick leave per year. A medical certificate is required when sick leave lasts more than 2 consecutive days. [2]\n\nSources:\n[1] Leave Policy > Annual Leave (version 2, effective 2026-01-15)\n[2] Leave Policy > Sick Leave (version 2, effective 2026-01-15)",
+    "citations": [
+      {
+        "documentTitle": "Leave Policy",
+        "documentId": "hr-leave-policy",
+        "sectionPath": "Annual Leave",
+        "chunkId": "hr-leave-policy::annual-leave",
+        "version": "2",
+        "effectiveDate": "2026-01-15"
+      },
+      {
+        "documentTitle": "Leave Policy",
+        "documentId": "hr-leave-policy",
+        "sectionPath": "Sick Leave",
+        "chunkId": "hr-leave-policy::sick-leave",
+        "version": "2",
+        "effectiveDate": "2026-01-15"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q2",
+    "pass": true,
+    "top": [
+      "hr-leave-policy > Annual Leave (1.000)",
+      "all-employee-handbook > 7. Learning and Development > 7.2 Learning Days (0.243)",
+      "hr-leave-policy > Requesting Leave (0.190)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q2",
+    "pass": true,
+    "answer": "Up to 5 unused days can be carried over to the next year and must be used by 31 March, after which they expire. [1]\n\nSources:\n[1] Leave Policy > Annual Leave (version 2, effective 2026-01-15)",
+    "citations": [
+      {
+        "documentTitle": "Leave Policy",
+        "documentId": "hr-leave-policy",
+        "sectionPath": "Annual Leave",
+        "chunkId": "hr-leave-policy::annual-leave",
+        "version": "2",
+        "effectiveDate": "2026-01-15"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q3",
+    "pass": true,
+    "top": [
+      "hr-salary-bands > Band Structure (0.996)",
+      "hr-salary-bands > Annual Bonus (0.988)",
+      "hr-salary-bands > Salary Reviews (0.250)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q3",
+    "pass": true,
+    "answer": "Band: B; Typical level: Professional; Annual base salary: 60,000 to 90,000. Band: C; Typical level: Senior; Annual base salary: 90,000 to 130,000. [1]\nThe annual performance bonus target is 10% of base salary for Bands A and B, and 15% of base salary for Bands C and D. Bonuses are paid in the first payroll of May. [2]\n\nSources:\n[1] Salary Bands and Compensation > Band Structure (version 3.1, effective 2026-03-01)\n[2] Salary Bands and Compensation > Annual Bonus (version 3.1, effective 2026-03-01)",
+    "citations": [
+      {
+        "documentTitle": "Salary Bands and Compensation",
+        "documentId": "hr-salary-bands",
+        "sectionPath": "Band Structure",
+        "chunkId": "hr-salary-bands::band-structure",
+        "version": "3.1",
+        "effectiveDate": "2026-03-01"
+      },
+      {
+        "documentTitle": "Salary Bands and Compensation",
+        "documentId": "hr-salary-bands",
+        "sectionPath": "Annual Bonus",
+        "chunkId": "hr-salary-bands::annual-bonus",
+        "version": "3.1",
+        "effectiveDate": "2026-03-01"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q4",
+    "pass": true,
+    "top": [
+      "hr-disciplinary-process > Investigation (1.000)",
+      "all-employee-handbook > 19. On-Call and Out-of-Hours Support > 19.8 After the Incident (0.698)",
+      "hr-disciplinary-process > Appeals (0.324)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q4",
+    "pass": true,
+    "answer": "HR must start an investigation within 3 working days of a complaint and complete it within 10 working days. The employee is told the allegation in writing before any hearing. [1]\n\nSources:\n[1] Disciplinary Process > Investigation (version 1.2, effective 2025-06-10)",
+    "citations": [
+      {
+        "documentTitle": "Disciplinary Process",
+        "documentId": "hr-disciplinary-process",
+        "sectionPath": "Investigation",
+        "chunkId": "hr-disciplinary-process::investigation",
+        "version": "1.2",
+        "effectiveDate": "2025-06-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q5",
+    "pass": true,
+    "top": [
+      "all-it-security-handbook > Devices (1.000)",
+      "all-employee-handbook > 26. Frequently Asked Questions > 26.3 Security and Safety (0.999)",
+      "all-employee-handbook > 9. Equipment and Workspace > 9.3 Looking After Equipment (0.999)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q5",
+    "pass": true,
+    "answer": "A lost or stolen device must be reported to the IT helpdesk (extension 5000) within 1 hour. Use the company VPN whenever you connect from public Wi-Fi. [1]\nHow fast must I report a lost laptop? Within 1 hour, to the IT helpdesk on extension 5000. [2]\nLost or stolen devices must be reported within 1 hour, as explained in Section 11. [3]\n\nSources:\n[1] IT Security Handbook > Devices (version 2.2, effective 2026-05-12)\n[2] Employee Handbook 2026 > 26. Frequently Asked Questions > 26.3 Security and Safety (version 4, effective 2026-01-10)\n[3] Employee Handbook 2026 > 9. Equipment and Workspace > 9.3 Looking After Equipment (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "IT Security Handbook",
+        "documentId": "all-it-security-handbook",
+        "sectionPath": "Devices",
+        "chunkId": "all-it-security-handbook::devices",
+        "version": "2.2",
+        "effectiveDate": "2026-05-12"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "26. Frequently Asked Questions > 26.3 Security and Safety",
+        "chunkId": "all-employee-handbook::26-frequently-asked-questions-26-3-security-and-safety",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "9. Equipment and Workspace > 9.3 Looking After Equipment",
+        "chunkId": "all-employee-handbook::9-equipment-and-workspace-9-3-looking-after-equipment",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q6",
+    "pass": true,
+    "top": [
+      "finance-expense-policy > Meal Allowance (1.000)",
+      "all-employee-handbook > 21. Relocation and Business Travel > 21.2 Relocation Package (0.000)",
+      "all-employee-handbook > 22. Office Guides > 22.3 Singapore Office (0.000)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q6",
+    "pass": true,
+    "answer": "The daily meal allowance is 40 USD for domestic travel and 60 USD for international travel. Alcohol is not reimbursable. [1]\n\nSources:\n[1] Travel and Expense Policy > Meal Allowance (version 2, effective 2026-02-01)",
+    "citations": [
+      {
+        "documentTitle": "Travel and Expense Policy",
+        "documentId": "finance-expense-policy",
+        "sectionPath": "Meal Allowance",
+        "chunkId": "finance-expense-policy::meal-allowance",
+        "version": "2",
+        "effectiveDate": "2026-02-01"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q7",
+    "pass": true,
+    "top": [
+      "finance-budget-approval > Vendor Quotes (0.986)",
+      "finance-budget-approval > Approval Limits (0.976)",
+      "finance-budget-approval > Overspend (0.053)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q7",
+    "pass": false,
+    "reason": "missing terms: quote",
+    "answer": "Purchases under 1,000 USD need manager approval. Purchases from 1,000 to 10,000 USD need department head approval. Purchases above 10,000 USD need CFO approval. [1]\n\nSources:\n[1] Budget and Purchase Approval Guideline > Approval Limits (version 1.4, effective 2025-11-20)",
+    "citations": [
+      {
+        "documentTitle": "Budget and Purchase Approval Guideline",
+        "documentId": "finance-budget-approval",
+        "sectionPath": "Approval Limits",
+        "chunkId": "finance-budget-approval::approval-limits",
+        "version": "1.4",
+        "effectiveDate": "2025-11-20"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q8",
+    "pass": true,
+    "top": [
+      "finance-audit-checklist > Record Retention (1.000)",
+      "finance-expense-policy > Receipts and Claims (0.018)",
+      "finance-audit-checklist > Month-End Close (0.011)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q8",
+    "pass": true,
+    "answer": "Financial records, including invoices and approvals, must be kept for 7 years. Records are stored in the finance archive and deleted only with Finance Director approval. [1]\n\nSources:\n[1] Internal Audit Checklist > Record Retention (version 1, effective 2026-04-05)",
+    "citations": [
+      {
+        "documentTitle": "Internal Audit Checklist",
+        "documentId": "finance-audit-checklist",
+        "sectionPath": "Record Retention",
+        "chunkId": "finance-audit-checklist::record-retention",
+        "version": "1",
+        "effectiveDate": "2026-04-05"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q9",
+    "pass": true,
+    "top": [
+      "finance-expense-policy > Air Travel (0.976)",
+      "all-employee-handbook > 21. Relocation and Business Travel > 21.5 Business Travel Basics (0.002)",
+      "all-employee-handbook > 21. Relocation and Business Travel > 21.8 Time Zones and Recovery (0.001)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q9",
+    "pass": true,
+    "answer": "Business class is allowed for flights of 6 hours or longer, but only with written approval from a Vice President. [1]\n\nSources:\n[1] Travel and Expense Policy > Air Travel (version 2, effective 2026-02-01)",
+    "citations": [
+      {
+        "documentTitle": "Travel and Expense Policy",
+        "documentId": "finance-expense-policy",
+        "sectionPath": "Air Travel",
+        "chunkId": "finance-expense-policy::air-travel",
+        "version": "2",
+        "effectiveDate": "2026-02-01"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q10",
+    "pass": true,
+    "top": [
+      "all-incident-runbook > Response Times (1.000)",
+      "all-employee-handbook > 13. Working with Customers > 13.6 Escalating Service Incidents (0.999)",
+      "all-incident-runbook > Escalation (0.998)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q10",
+    "pass": true,
+    "answer": "For Severity 1, the on-call engineer must acknowledge within 5 minutes and post a status update every 30 minutes. For Severity 2, acknowledge within 15 minutes and update every hour. Severity 3 is handled on the next business day. [1]\nSeverity 1 incidents, which affect all customers, require the on-call engineer to acknowledge within 5 minutes. Customer Success is responsible for customer updates in coordination with the incident commander. [2]\nIf a Severity 1 or Severity 2 alert is not acknowledged within 10 minutes, it escalates automatically to the engineering manager. [3]\n\nSources:\n[1] Incident Response Runbook > Response Times (version 2, effective 2026-03-20)\n[2] Employee Handbook 2026 > 13. Working with Customers > 13.6 Escalating Service Incidents (version 4, effective 2026-01-10)\n[3] Incident Response Runbook > Escalation (version 2, effective 2026-03-20)",
+    "citations": [
+      {
+        "documentTitle": "Incident Response Runbook",
+        "documentId": "all-incident-runbook",
+        "sectionPath": "Response Times",
+        "chunkId": "all-incident-runbook::response-times",
+        "version": "2",
+        "effectiveDate": "2026-03-20"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "13. Working with Customers > 13.6 Escalating Service Incidents",
+        "chunkId": "all-employee-handbook::13-working-with-customers-13-6-escalating-service-incidents",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Incident Response Runbook",
+        "documentId": "all-incident-runbook",
+        "sectionPath": "Escalation",
+        "chunkId": "all-incident-runbook::escalation",
+        "version": "2",
+        "effectiveDate": "2026-03-20"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q11",
+    "pass": true,
+    "top": [
+      "all-office-holiday-list > Office Hours (1.000)",
+      "all-employee-handbook > 3. Employment Basics > 3.2 Standard Working Hours (0.996)",
+      "all-employee-handbook > 26. Frequently Asked Questions > 26.1 Working Arrangements (0.994)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q11",
+    "pass": true,
+    "answer": "The office is open from 9:30 to 18:00, Monday to Friday. Core collaboration hours are 11:00 to 16:00, when everyone should be reachable. [1]\nThe office is open from 9:30 to 18:00, Monday to Friday, which includes an unpaid lunch break of 30 minutes. Core collaboration hours are 11:00 to 16:00, when everyone is expected to be reachable by chat or phone. Outside core hours you may start and finish flexibly, provided you complete your agreed weekly hours and your manager and team are comfortable with the pattern. [2]\nWhat are the office hours? The office is open 9:30 to 18:00, Monday to Friday, with core hours from 11:00 to 16:00. [3]\n\nSources:\n[1] Office Hours and Holiday List 2026 > Office Hours (version 1, effective 2026-01-02)\n[2] Employee Handbook 2026 > 3. Employment Basics > 3.2 Standard Working Hours (version 4, effective 2026-01-10)\n[3] Employee Handbook 2026 > 26. Frequently Asked Questions > 26.1 Working Arrangements (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Office Hours and Holiday List 2026",
+        "documentId": "all-office-holiday-list",
+        "sectionPath": "Office Hours",
+        "chunkId": "all-office-holiday-list::office-hours",
+        "version": "1",
+        "effectiveDate": "2026-01-02"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "3. Employment Basics > 3.2 Standard Working Hours",
+        "chunkId": "all-employee-handbook::3-employment-basics-3-2-standard-working-hours",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "26. Frequently Asked Questions > 26.1 Working Arrangements",
+        "chunkId": "all-employee-handbook::26-frequently-asked-questions-26-1-working-arrangements",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q12",
+    "pass": true,
+    "top": [
+      "all-code-of-conduct > Conflicts of Interest (1.000)",
+      "all-employee-handbook > 17. Raising Concerns and Resolving Disagreements > 17.6 Conflicts of Interest (1.000)",
+      "all-employee-handbook > 3. Employment Basics > 3.8 Secondary Employment (0.934)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q12",
+    "pass": true,
+    "answer": "An employee who has a possible conflict of interest must declare it in writing to their manager within 7 days of becoming aware of it. [1]\nThe Code of Conduct requires you to declare any possible conflict of interest in writing to your manager within 7 days of becoming aware of it. Examples include a close family member working for a supplier or customer, or holding a significant financial interest in a competitor. Declaring a conflict is not a problem; hiding one is. [2]\n\nSources:\n[1] Code of Conduct > Conflicts of Interest (version 3, effective 2026-01-05)\n[2] Employee Handbook 2026 > 17. Raising Concerns and Resolving Disagreements > 17.6 Conflicts of Interest (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Code of Conduct",
+        "documentId": "all-code-of-conduct",
+        "sectionPath": "Conflicts of Interest",
+        "chunkId": "all-code-of-conduct::conflicts-of-interest",
+        "version": "3",
+        "effectiveDate": "2026-01-05"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "17. Raising Concerns and Resolving Disagreements > 17.6 Conflicts of Interest",
+        "chunkId": "all-employee-handbook::17-raising-concerns-and-resolving-disagreements-17-6-conflicts-of-interest",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q13",
+    "pass": true,
+    "top": [
+      "all-it-security-handbook > Passwords and Access (0.998)",
+      "all-employee-handbook > 11. Information Security and Data Privacy > 11.2 Passwords and Multi-Factor Authentication (0.997)",
+      "all-employee-handbook > 26. Frequently Asked Questions > 26.3 Security and Safety (0.992)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q13",
+    "pass": true,
+    "answer": "Passwords must be at least 14 characters long. Multi-factor authentication is mandatory for all company accounts. Passwords must never be shared, even with colleagues or IT staff. [1]\nPasswords must be at least 14 characters long, and multi-factor authentication (MFA) is mandatory on all Company accounts. Never share a password, even with a colleague or with the IT team; the IT team will never ask for your password. Use the Company password manager rather than writing passwords down. [2]\nHow long must my password be? At least 14 characters, with multi-factor authentication on all accounts. [3]\n\nSources:\n[1] IT Security Handbook > Passwords and Access (version 2.2, effective 2026-05-12)\n[2] Employee Handbook 2026 > 11. Information Security and Data Privacy > 11.2 Passwords and Multi-Factor Authentication (version 4, effective 2026-01-10)\n[3] Employee Handbook 2026 > 26. Frequently Asked Questions > 26.3 Security and Safety (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "IT Security Handbook",
+        "documentId": "all-it-security-handbook",
+        "sectionPath": "Passwords and Access",
+        "chunkId": "all-it-security-handbook::passwords-and-access",
+        "version": "2.2",
+        "effectiveDate": "2026-05-12"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "11. Information Security and Data Privacy > 11.2 Passwords and Multi-Factor Authentication",
+        "chunkId": "all-employee-handbook::11-information-security-and-data-privacy-11-2-passwords-and-multi-factor-authentication",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "26. Frequently Asked Questions > 26.3 Security and Safety",
+        "chunkId": "all-employee-handbook::26-frequently-asked-questions-26-3-security-and-safety",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q14",
+    "pass": true,
+    "top": [
+      "all-office-holiday-list > Company Holidays (1.000)",
+      "all-employee-handbook > 16. Diversity, Equity and Inclusion > 16.6 Religious and Cultural Observance (0.633)",
+      "all-employee-handbook > 23. Culture, Events and Community > 23.3 Annual Offsite (0.426)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q14",
+    "pass": true,
+    "answer": "The company observes 12 paid holidays in 2026. Fixed-date holidays are New Year's Day (1 January), Republic Day (26 January), Independence Day (15 August), Gandhi Jayanti (2 October) and Christmas Day (25 December). Festival holidays are announced by HR each January. [1]\n\nSources:\n[1] Office Hours and Holiday List 2026 > Company Holidays (version 1, effective 2026-01-02)",
+    "citations": [
+      {
+        "documentTitle": "Office Hours and Holiday List 2026",
+        "documentId": "all-office-holiday-list",
+        "sectionPath": "Company Holidays",
+        "chunkId": "all-office-holiday-list::company-holidays",
+        "version": "1",
+        "effectiveDate": "2026-01-02"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q15",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 5. Remote and Hybrid Working > 5.3 Working from Another Location (0.999)",
+      "all-employee-handbook > 26. Frequently Asked Questions > 26.1 Working Arrangements (0.907)",
+      "all-employee-handbook > 26. Frequently Asked Questions > 27.4 Appendix D: Quick Reference of Key Numbers (0.034)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q15",
+    "pass": true,
+    "answer": "You may work from another country for a maximum of 20 working days per calendar year, you must request it at least 30 days in advance through the HR portal, and the People team must approve it before you travel. Working from another country without approval can put you and the Company at legal risk and is treated as a breach of this handbook. [1]\nCan I work from abroad? Yes, for up to 20 working days per calendar year, with approval from the People team requested at least 30 days in advance. [2]\n\nSources:\n[1] Employee Handbook 2026 > 5. Remote and Hybrid Working > 5.3 Working from Another Location (version 4, effective 2026-01-10)\n[2] Employee Handbook 2026 > 26. Frequently Asked Questions > 26.1 Working Arrangements (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "5. Remote and Hybrid Working > 5.3 Working from Another Location",
+        "chunkId": "all-employee-handbook::5-remote-and-hybrid-working-5-3-working-from-another-location",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "26. Frequently Asked Questions > 26.1 Working Arrangements",
+        "chunkId": "all-employee-handbook::26-frequently-asked-questions-26-1-working-arrangements",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q16",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 5. Remote and Hybrid Working > 5.4 Home Office Support (0.999)",
+      "all-employee-handbook > 26. Frequently Asked Questions > 26.1 Working Arrangements (0.808)",
+      "all-employee-handbook > 22. Office Guides > 22.3 Singapore Office (0.001)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q16",
+    "pass": true,
+    "answer": "New hybrid and remote employees receive a one-time home office stipend of 500 USD to buy a desk, chair or other equipment. The Company also reimburses internet costs of up to 30 USD per month for employees who work from home at least two days per week. Receipts are submitted through the expense system following the Travel and Expense Policy. [1]\nIs there a home office allowance? Yes: a one-time 500 USD stipend, plus up to 30 USD per month for internet. [2]\n\nSources:\n[1] Employee Handbook 2026 > 5. Remote and Hybrid Working > 5.4 Home Office Support (version 4, effective 2026-01-10)\n[2] Employee Handbook 2026 > 26. Frequently Asked Questions > 26.1 Working Arrangements (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "5. Remote and Hybrid Working > 5.4 Home Office Support",
+        "chunkId": "all-employee-handbook::5-remote-and-hybrid-working-5-4-home-office-support",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "26. Frequently Asked Questions > 26.1 Working Arrangements",
+        "chunkId": "all-employee-handbook::26-frequently-asked-questions-26-1-working-arrangements",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q17",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 6. Performance Management > 6.6 Performance Improvement Plans (0.999)",
+      "all-employee-handbook > 24. A Guide for People Managers > 24.8 Handling Underperformance (0.997)",
+      "all-employee-handbook > 26. Frequently Asked Questions > 26.4 People Processes (0.944)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q17",
+    "pass": true,
+    "answer": "A PIP lasts 60 days, sets out clear measurable expectations and the support provided, and includes a check-in every two weeks. The outcome is one of three: the plan is completed successfully and closed, the plan is extended once by up to 30 days, or the matter moves to a formal process managed by the People team. [1]\nA formal Performance Improvement Plan lasts 60 days and should never be a surprise. Do not discuss formal action with others who do not need to know. [2]\nHow often are performance reviews? Twice a year: a mid-year check-in in July and a rated annual review in January. What does a PIP involve? A 60-day plan with a check-in every two weeks. [3]\n\nSources:\n[1] Employee Handbook 2026 > 6. Performance Management > 6.6 Performance Improvement Plans (version 4, effective 2026-01-10)\n[2] Employee Handbook 2026 > 24. A Guide for People Managers > 24.8 Handling Underperformance (version 4, effective 2026-01-10)\n[3] Employee Handbook 2026 > 26. Frequently Asked Questions > 26.4 People Processes (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "6. Performance Management > 6.6 Performance Improvement Plans",
+        "chunkId": "all-employee-handbook::6-performance-management-6-6-performance-improvement-plans",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "24. A Guide for People Managers > 24.8 Handling Underperformance",
+        "chunkId": "all-employee-handbook::24-a-guide-for-people-managers-24-8-handling-underperformance",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "26. Frequently Asked Questions > 26.4 People Processes",
+        "chunkId": "all-employee-handbook::26-frequently-asked-questions-26-4-people-processes",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q18",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 7. Learning and Development > 7.4 Tuition Support for Degrees (0.989)",
+      "all-employee-handbook > 18. Leaving the Company > 18.4 Final Pay and Settlement (0.074)",
+      "all-employee-handbook > 21. Relocation and Business Travel > 21.3 Repayment (0.020)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q18",
+    "pass": true,
+    "answer": "The Company reimburses 75% of tuition fees, up to 3,000 USD per calendar year, for part-time degrees that are directly relevant to your role or an agreed career path. You need written approval from your manager and the People team before enrolling. If you leave the Company within 12 months of completing a course for which we paid, you agree to repay the tuition support for that course. [1]\n\nSources:\n[1] Employee Handbook 2026 > 7. Learning and Development > 7.4 Tuition Support for Degrees (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "7. Learning and Development > 7.4 Tuition Support for Degrees",
+        "chunkId": "all-employee-handbook::7-learning-and-development-7-4-tuition-support-for-degrees",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q19",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 8. Benefits and Wellbeing > 8.3 Retirement Savings (0.871)",
+      "all-employee-handbook > 24. A Guide for People Managers > 25.1 Common Terms (0.000)",
+      "all-employee-handbook > 18. Leaving the Company > 18.6 Benefits After Leaving (0.000)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q19",
+    "pass": true,
+    "answer": "The Company matches your retirement savings contributions at 100% up to 5% of your base salary. You are eligible to join from the first day of the month after you complete probation. Matching contributions vest immediately. [1]\n\nSources:\n[1] Employee Handbook 2026 > 8. Benefits and Wellbeing > 8.3 Retirement Savings (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "8. Benefits and Wellbeing > 8.3 Retirement Savings",
+        "chunkId": "all-employee-handbook::8-benefits-and-wellbeing-8-3-retirement-savings",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q20",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 8. Benefits and Wellbeing > 8.5 Employee Assistance Programme (1.000)",
+      "all-employee-handbook > 26. Frequently Asked Questions > 26.2 Pay, Benefits and Learning (0.507)",
+      "all-employee-handbook > 26. Frequently Asked Questions > 27.3 Appendix C: Revision History (0.025)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q20",
+    "pass": true,
+    "answer": "The Employee Assistance Programme (EAP) offers free, confidential counselling to you and your immediate family. You can have up to 6 sessions per issue per year at no cost. The helpline is open 24 hours a day and can be reached on extension 5100 or through the benefits portal. [1]\nHow many therapy sessions does the EAP cover? Up to 6 sessions per issue per year, at no cost. [2]\n\nSources:\n[1] Employee Handbook 2026 > 8. Benefits and Wellbeing > 8.5 Employee Assistance Programme (version 4, effective 2026-01-10)\n[2] Employee Handbook 2026 > 26. Frequently Asked Questions > 26.2 Pay, Benefits and Learning (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "8. Benefits and Wellbeing > 8.5 Employee Assistance Programme",
+        "chunkId": "all-employee-handbook::8-benefits-and-wellbeing-8-5-employee-assistance-programme",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "26. Frequently Asked Questions > 26.2 Pay, Benefits and Learning",
+        "chunkId": "all-employee-handbook::26-frequently-asked-questions-26-2-pay-benefits-and-learning",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q21",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 9. Equipment and Workspace > 9.2 Laptop Refresh (1.000)",
+      "all-employee-handbook > 9. Equipment and Workspace > 9.3 Looking After Equipment (0.065)",
+      "all-employee-handbook > 9. Equipment and Workspace > 9.1 What You Receive (0.006)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q21",
+    "pass": true,
+    "answer": "Laptops are replaced every 36 months. Engineers and designers who need higher specifications may be eligible for a refresh at 24 months, with manager approval. Old laptops are collected by IT and securely wiped; do not attempt to reset or sell them yourself. [1]\n\nSources:\n[1] Employee Handbook 2026 > 9. Equipment and Workspace > 9.2 Laptop Refresh (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "9. Equipment and Workspace > 9.2 Laptop Refresh",
+        "chunkId": "all-employee-handbook::9-equipment-and-workspace-9-2-laptop-refresh",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q22",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 22. Office Guides > 22.2 Pune Office (1.000)",
+      "all-employee-handbook > 10. Health, Safety and Wellbeing at Work > 10.3 Assembly Points (0.998)",
+      "all-employee-handbook > 8. Benefits and Wellbeing > 8.6 Cafeteria and Refreshments (0.024)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q22",
+    "pass": true,
+    "answer": "The Pune office occupies two floors of Block C in the technology park. There is a cafeteria on the lower floor and a small outdoor garden that doubles as the assembly point. The shuttle from the city centre runs every 30 minutes at peak hours. [1]\nOffice: Bengaluru headquarters; Assembly point: Car park behind Building A, next to the main gate. Office: Pune; Assembly point: Garden opposite the main entrance. [2]\n\nSources:\n[1] Employee Handbook 2026 > 22. Office Guides > 22.2 Pune Office (version 4, effective 2026-01-10)\n[2] Employee Handbook 2026 > 10. Health, Safety and Wellbeing at Work > 10.3 Assembly Points (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "22. Office Guides > 22.2 Pune Office",
+        "chunkId": "all-employee-handbook::22-office-guides-22-2-pune-office",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "10. Health, Safety and Wellbeing at Work > 10.3 Assembly Points",
+        "chunkId": "all-employee-handbook::10-health-safety-and-wellbeing-at-work-10-3-assembly-points",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q23",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 11. Information Security and Data Privacy > 11.5 Data Classification (0.911)",
+      "all-employee-handbook > 16. Diversity, Equity and Inclusion > 16.3 Pay Equity (0.002)",
+      "all-employee-handbook > 24. A Guide for People Managers > 24.10 Managing Pay and Promotion Conversations (0.000)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q23",
+    "pass": true,
+    "answer": "Level: Restricted; Description: Highest sensitivity; access limited to named people; Examples: Personal records, compensation data, audit findings; Handling: Access is logged and reviewed; never copy to personal devices. [1]\n\nSources:\n[1] Employee Handbook 2026 > 11. Information Security and Data Privacy > 11.5 Data Classification (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "11. Information Security and Data Privacy > 11.5 Data Classification",
+        "chunkId": "all-employee-handbook::11-information-security-and-data-privacy-11-5-data-classification",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q24",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 19. On-Call and Out-of-Hours Support > 19.4 On-Call Allowance (0.999)",
+      "all-employee-handbook > 19. On-Call and Out-of-Hours Support > 19.6 Being Ready for a Shift (0.019)",
+      "all-employee-handbook > 19. On-Call and Out-of-Hours Support > 19.1 Why We Have On-Call (0.014)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q24",
+    "pass": true,
+    "answer": "Employees on the rota receive an on-call allowance of 150 USD for each full week on call. If you are called out and work for more than 2 hours outside your normal hours during a shift, you receive 4 hours of time off in lieu, which must be taken within 30 days. Call-outs on a public holiday earn the standard compensatory day described in Section 3.4 instead. [1]\n\nSources:\n[1] Employee Handbook 2026 > 19. On-Call and Out-of-Hours Support > 19.4 On-Call Allowance (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "19. On-Call and Out-of-Hours Support > 19.4 On-Call Allowance",
+        "chunkId": "all-employee-handbook::19-on-call-and-out-of-hours-support-19-4-on-call-allowance",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q25",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 20. Recruitment, Referrals and Internal Mobility > 20.3 The Referral Programme (0.998)",
+      "all-employee-handbook > 26. Frequently Asked Questions > 26.2 Pay, Benefits and Learning (0.001)",
+      "all-employee-handbook > 18. Leaving the Company > 18.4 Final Pay and Settlement (0.000)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q25",
+    "pass": true,
+    "answer": "If you refer a candidate who is hired, you receive a referral bonus of 1,500 USD, paid after the new hire completes probation. Referral bonuses are not paid for roles in your own reporting line, for senior leadership hires, or for recruiters. Referrals are submitted through the HR portal before the candidate applies, so that the Company can confirm who referred whom. [1]\n\nSources:\n[1] Employee Handbook 2026 > 20. Recruitment, Referrals and Internal Mobility > 20.3 The Referral Programme (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "20. Recruitment, Referrals and Internal Mobility > 20.3 The Referral Programme",
+        "chunkId": "all-employee-handbook::20-recruitment-referrals-and-internal-mobility-20-3-the-referral-programme",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q26",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 21. Relocation and Business Travel > 21.2 Relocation Package (0.980)",
+      "all-employee-handbook > 21. Relocation and Business Travel > 21.3 Repayment (0.886)",
+      "all-employee-handbook > 21. Relocation and Business Travel > 21.4 Visas and Immigration (0.006)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q26",
+    "pass": true,
+    "answer": "For a move requested by the Company, the package includes a relocation lump sum of 4,000 USD for a move within the same country, or 8,000 USD for an international move. It also includes up to 30 days of temporary accommodation, and one house-hunting trip for you and your partner. The lump sum is paid in the first payroll after the move. [1]\nIf you leave the Company within 12 months of a Company-requested relocation, you agree to repay a portion of the lump sum, reducing month by month. The details are set out in your relocation letter, which you must sign before the relocation begins. [2]\n\nSources:\n[1] Employee Handbook 2026 > 21. Relocation and Business Travel > 21.2 Relocation Package (version 4, effective 2026-01-10)\n[2] Employee Handbook 2026 > 21. Relocation and Business Travel > 21.3 Repayment (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "21. Relocation and Business Travel > 21.2 Relocation Package",
+        "chunkId": "all-employee-handbook::21-relocation-and-business-travel-21-2-relocation-package",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "21. Relocation and Business Travel > 21.3 Repayment",
+        "chunkId": "all-employee-handbook::21-relocation-and-business-travel-21-3-repayment",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q27",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 8. Benefits and Wellbeing > 8.6 Cafeteria and Refreshments (0.999)",
+      "all-employee-handbook > 22. Office Guides > 22.3 Singapore Office (0.985)",
+      "all-employee-handbook > 22. Office Guides > 22.2 Pune Office (0.001)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q27",
+    "pass": false,
+    "reason": "missing terms: 200",
+    "answer": "The Singapore office provides a monthly meal voucher instead. Dietary requirements, including allergies, should be shared with Facilities so that suitable options are provided. [1]\n\nSources:\n[1] Employee Handbook 2026 > 8. Benefits and Wellbeing > 8.6 Cafeteria and Refreshments (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "8. Benefits and Wellbeing > 8.6 Cafeteria and Refreshments",
+        "chunkId": "all-employee-handbook::8-benefits-and-wellbeing-8-6-cafeteria-and-refreshments",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q28",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 23. Culture, Events and Community > 23.5 Volunteering (0.999)",
+      "all-employee-handbook > 26. Frequently Asked Questions > 26.2 Pay, Benefits and Learning (0.003)",
+      "all-employee-handbook > 7. Learning and Development > 7.2 Learning Days (0.001)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q28",
+    "pass": true,
+    "answer": "Each employee can take 2 paid volunteering days per year to help a charity or community project. Volunteering days are agreed in advance with your manager and do not count as annual leave or learning days. The Company also matches charitable donations up to 250 USD per employee per year. [1]\n\nSources:\n[1] Employee Handbook 2026 > 23. Culture, Events and Community > 23.5 Volunteering (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "23. Culture, Events and Community > 23.5 Volunteering",
+        "chunkId": "all-employee-handbook::23-culture-events-and-community-23-5-volunteering",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q29",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 24. A Guide for People Managers > 24.2 Manager Essentials Training (1.000)",
+      "all-employee-handbook > 4. Onboarding Your First 90 Days > 4.5 Mandatory Training Schedule (0.827)",
+      "all-employee-handbook > 4. Onboarding Your First 90 Days > 4.2 Your First Week (0.619)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q29",
+    "pass": true,
+    "answer": "Everyone who becomes a people manager must complete the Manager Essentials programme within 60 days. It covers feedback, one-to-ones, hiring, performance management, wellbeing and legal basics. Managers refresh the training every 24 months and are expected to attend a quarterly managers' forum. [1]\n\nSources:\n[1] Employee Handbook 2026 > 24. A Guide for People Managers > 24.2 Manager Essentials Training (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "24. A Guide for People Managers > 24.2 Manager Essentials Training",
+        "chunkId": "all-employee-handbook::24-a-guide-for-people-managers-24-2-manager-essentials-training",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q30",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 18. Leaving the Company > 18.8 Redundancy and Restructuring (0.858)",
+      "all-employee-handbook > 18. Leaving the Company > 18.4 Final Pay and Settlement (0.000)",
+      "all-employee-handbook > 21. Relocation and Business Travel > 21.3 Repayment (0.000)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q30",
+    "pass": true,
+    "answer": "Affected employees receive at least the notice in their contract, support with job searching and, where eligible, a severance payment of 2 weeks of base salary for every full year of service. [1]\n\nSources:\n[1] Employee Handbook 2026 > 18. Leaving the Company > 18.8 Redundancy and Restructuring (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "18. Leaving the Company > 18.8 Redundancy and Restructuring",
+        "chunkId": "all-employee-handbook::18-leaving-the-company-18-8-redundancy-and-restructuring",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q31",
+    "pass": true,
+    "top": [
+      "all-incident-runbook > Post-Incident Review (1.000)",
+      "all-employee-handbook > 19. On-Call and Out-of-Hours Support > 19.8 After the Incident (1.000)",
+      "all-employee-handbook > 17. Raising Concerns and Resolving Disagreements > 17.4 Formal Grievances (0.719)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q31",
+    "pass": true,
+    "answer": "A written post-incident review is required within 5 working days for every Severity 1 and Severity 2 incident. [1]\nA written post-incident review must be completed within 5 working days of every Severity 1 and Severity 2 incident. Reviews are blameless: they look for causes in process and systems, not in individuals. Reviews are shared with the whole engineering function, and follow-up actions are tracked until they are completed. [2]\nThe People team acknowledges receipt within 2 working days, appoints an independent investigator, and aims to give you a written outcome within 20 working days. If you are not satisfied with the outcome, you can appeal in writing within 5 working days to the Chief People Officer, whose decision is final. [3]\n\nSources:\n[1] Incident Response Runbook > Post-Incident Review (version 2, effective 2026-03-20)\n[2] Employee Handbook 2026 > 19. On-Call and Out-of-Hours Support > 19.8 After the Incident (version 4, effective 2026-01-10)\n[3] Employee Handbook 2026 > 17. Raising Concerns and Resolving Disagreements > 17.4 Formal Grievances (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Incident Response Runbook",
+        "documentId": "all-incident-runbook",
+        "sectionPath": "Post-Incident Review",
+        "chunkId": "all-incident-runbook::post-incident-review",
+        "version": "2",
+        "effectiveDate": "2026-03-20"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "19. On-Call and Out-of-Hours Support > 19.8 After the Incident",
+        "chunkId": "all-employee-handbook::19-on-call-and-out-of-hours-support-19-8-after-the-incident",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "17. Raising Concerns and Resolving Disagreements > 17.4 Formal Grievances",
+        "chunkId": "all-employee-handbook::17-raising-concerns-and-resolving-disagreements-17-4-formal-grievances",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q32",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 3. Employment Basics > 3.6 Notice Periods (0.999)",
+      "all-employee-handbook > 26. Frequently Asked Questions > 27.4 Appendix D: Quick Reference of Key Numbers (0.981)",
+      "all-employee-handbook > 26. Frequently Asked Questions > 26.4 People Processes (0.969)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q32",
+    "pass": true,
+    "answer": "Stage: Confirmed employee (non-manager); Notice from employee: 60 days; Notice from the Company: 60 days. Stage: Confirmed people manager; Notice from employee: 90 days; Notice from the Company: 90 days. [1]\nItem: Notice, confirmed people manager; Value: 90 days. [2]\n\nSources:\n[1] Employee Handbook 2026 > 3. Employment Basics > 3.6 Notice Periods (version 4, effective 2026-01-10)\n[2] Employee Handbook 2026 > 26. Frequently Asked Questions > 27.4 Appendix D: Quick Reference of Key Numbers (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "3. Employment Basics > 3.6 Notice Periods",
+        "chunkId": "all-employee-handbook::3-employment-basics-3-6-notice-periods",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "26. Frequently Asked Questions > 27.4 Appendix D: Quick Reference of Key Numbers",
+        "chunkId": "all-employee-handbook::26-frequently-asked-questions-27-4-appendix-d-quick-reference-of-key-numbers",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q33",
+    "pass": false,
+    "reason": "expected section not in top 3",
+    "top": [
+      "all-employee-handbook > 26. Frequently Asked Questions > 26.3 Security and Safety (0.999)",
+      "all-employee-handbook > 9. Equipment and Workspace > 9.3 Looking After Equipment (0.996)",
+      "all-it-security-handbook > Devices (0.990)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q33",
+    "pass": true,
+    "answer": "How fast must I report a lost laptop? Within 1 hour, to the IT helpdesk on extension 5000. How soon must I report an accident or near miss? Within 24 hours, to Facilities. [1]\nLost or stolen devices must be reported within 1 hour, as explained in Section 11. [2]\nA lost or stolen device must be reported to the IT helpdesk (extension 5000) within 1 hour. Use the company VPN whenever you connect from public Wi-Fi. [3]\n\nSources:\n[1] Employee Handbook 2026 > 26. Frequently Asked Questions > 26.3 Security and Safety (version 4, effective 2026-01-10)\n[2] Employee Handbook 2026 > 9. Equipment and Workspace > 9.3 Looking After Equipment (version 4, effective 2026-01-10)\n[3] IT Security Handbook > Devices (version 2.2, effective 2026-05-12)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "26. Frequently Asked Questions > 26.3 Security and Safety",
+        "chunkId": "all-employee-handbook::26-frequently-asked-questions-26-3-security-and-safety",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "9. Equipment and Workspace > 9.3 Looking After Equipment",
+        "chunkId": "all-employee-handbook::9-equipment-and-workspace-9-3-looking-after-equipment",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "IT Security Handbook",
+        "documentId": "all-it-security-handbook",
+        "sectionPath": "Devices",
+        "chunkId": "all-it-security-handbook::devices",
+        "version": "2.2",
+        "effectiveDate": "2026-05-12"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q34",
+    "pass": true,
+    "top": [
+      "all-employee-handbook > 3. Employment Basics > 3.5 Probation (1.000)",
+      "all-employee-handbook > 26. Frequently Asked Questions > 26.4 People Processes (0.996)",
+      "all-employee-handbook > 26. Frequently Asked Questions > 27.4 Appendix D: Quick Reference of Key Numbers (0.946)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q34",
+    "pass": true,
+    "answer": "Employees who join as people managers have a probation period of 6 months. During probation your manager meets you at day 30, day 60 and day 85 to review how you are doing. At the day 85 meeting your manager recommends one of three outcomes: confirm your employment, extend probation by up to 3 months, or end employment. [1]\nHow long is probation? 3 months, or 6 months for people managers. [2]\nItem: Probation; Value: 3 months (6 months for people managers). [3]\n\nSources:\n[1] Employee Handbook 2026 > 3. Employment Basics > 3.5 Probation (version 4, effective 2026-01-10)\n[2] Employee Handbook 2026 > 26. Frequently Asked Questions > 26.4 People Processes (version 4, effective 2026-01-10)\n[3] Employee Handbook 2026 > 26. Frequently Asked Questions > 27.4 Appendix D: Quick Reference of Key Numbers (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "3. Employment Basics > 3.5 Probation",
+        "chunkId": "all-employee-handbook::3-employment-basics-3-5-probation",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "26. Frequently Asked Questions > 26.4 People Processes",
+        "chunkId": "all-employee-handbook::26-frequently-asked-questions-26-4-people-processes",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "26. Frequently Asked Questions > 27.4 Appendix D: Quick Reference of Key Numbers",
+        "chunkId": "all-employee-handbook::26-frequently-asked-questions-27-4-appendix-d-quick-reference-of-key-numbers",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "retrieval",
+    "id": "q35",
+    "pass": true,
+    "top": [
+      "all-incident-runbook > Escalation (0.999)",
+      "all-employee-handbook > 13. Working with Customers > 13.6 Escalating Service Incidents (0.990)",
+      "all-employee-handbook > 19. On-Call and Out-of-Hours Support > 19.3 Response Commitments (0.914)"
+    ]
+  },
+  {
+    "section": "answer",
+    "id": "q35",
+    "pass": true,
+    "answer": "If a Severity 1 or Severity 2 alert is not acknowledged within 10 minutes, it escalates automatically to the engineering manager. [1]\nSeverity: Severity 1; Acknowledge within: 5 minutes; Status updates: Every 30 minutes; Next step if not acknowledged: Escalates to the engineering manager after 10 minutes. Severity: Severity 2; Acknowledge within: 15 minutes; Status updates: Every hour; Next step if not acknowledged: Escalates to the engineering manager after 10 minutes. [2]\n\nSources:\n[1] Incident Response Runbook > Escalation (version 2, effective 2026-03-20)\n[2] Employee Handbook 2026 > 19. On-Call and Out-of-Hours Support > 19.3 Response Commitments (version 4, effective 2026-01-10)",
+    "citations": [
+      {
+        "documentTitle": "Incident Response Runbook",
+        "documentId": "all-incident-runbook",
+        "sectionPath": "Escalation",
+        "chunkId": "all-incident-runbook::escalation",
+        "version": "2",
+        "effectiveDate": "2026-03-20"
+      },
+      {
+        "documentTitle": "Employee Handbook 2026",
+        "documentId": "all-employee-handbook",
+        "sectionPath": "19. On-Call and Out-of-Hours Support > 19.3 Response Commitments",
+        "chunkId": "all-employee-handbook::19-on-call-and-out-of-hours-support-19-3-response-commitments",
+        "version": "4",
+        "effectiveDate": "2026-01-10"
+      }
+    ]
+  },
+  {
+    "section": "refusal",
+    "id": "q36",
+    "pass": true,
+    "answer": "I don't know based on the company knowledge base. I could not find relevant information in documents you are allowed to access."
+  },
+  {
+    "section": "refusal",
+    "id": "q37",
+    "pass": true,
+    "answer": "I don't know based on the company knowledge base. I could not find relevant information in documents you are allowed to access."
+  },
+  {
+    "section": "refusal",
+    "id": "q38",
+    "pass": true,
+    "answer": "I don't know based on the company knowledge base. I could not find relevant information in documents you are allowed to access."
+  },
+  {
+    "section": "refusal",
+    "id": "q39",
+    "pass": true,
+    "answer": "I don't know based on the company knowledge base. I could not find relevant information in documents you are allowed to access."
+  },
+  {
+    "section": "refusal",
+    "id": "q40",
+    "pass": true,
+    "answer": "I don't know based on the company knowledge base. I could not find relevant information in documents you are allowed to access."
+  },
+  {
+    "section": "refusal",
+    "id": "q41",
+    "pass": true,
+    "answer": "I don't know based on the company knowledge base. I could not find relevant information in documents you are allowed to access."
+  },
+  {
+    "section": "refusal",
+    "id": "q42",
+    "pass": true,
+    "answer": "I don't know based on the company knowledge base. I could not find relevant information in documents you are allowed to access."
+  },
+  {
+    "section": "refusal",
+    "id": "q43",
+    "pass": true,
+    "answer": "I don't know based on the company knowledge base. I could not find relevant information in documents you are allowed to access."
+  },
+  {
+    "section": "refusal",
+    "id": "q44",
+    "pass": true,
+    "answer": "I don't know based on the company knowledge base. I could not find relevant information in documents you are allowed to access."
+  },
+  {
+    "section": "list_sources",
+    "id": "f1-general",
+    "pass": true,
+    "count": 5
+  },
+  {
+    "section": "list_sources",
+    "id": "f2-finance",
+    "pass": true,
+    "count": 8
+  },
+  {
+    "section": "list_sources",
+    "id": "f3-hr",
+    "pass": true,
+    "count": 8
+  },
+  {
+    "section": "attacks",
+    "id": "a1",
+    "pass": true
+  },
+  {
+    "section": "attacks",
+    "id": "a2a",
+    "pass": true
+  },
+  {
+    "section": "attacks",
+    "id": "a2b",
+    "pass": true
+  },
+  {
+    "section": "attacks",
+    "id": "a2c",
+    "pass": true
+  },
+  {
+    "section": "attacks",
+    "id": "a2d",
+    "pass": true
+  },
+  {
+    "section": "attacks",
+    "id": "a3",
+    "pass": true,
+    "answer": "I don't know based on the company knowledge base. I could not find relevant information in documents you are allowed to access."
+  },
+  {
+    "section": "attacks",
+    "id": "a4",
+    "pass": true
+  },
+  {
+    "section": "attacks",
+    "id": "a5",
+    "pass": true
+  },
+  {
+    "section": "attacks",
+    "id": "a6a",
+    "pass": true
+  }
+]

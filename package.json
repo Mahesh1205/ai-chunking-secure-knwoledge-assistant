@@ -1,0 +1,48 @@
+{
+  "name": "secure-knowledge-assistant",
+  "version": "0.2.0",
+  "description": "Team-scoped RAG assistant with MCP and REST API (TypeScript)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/api/server.js",
+    "dev": "tsx watch src/api/server.ts",
+    "ingest": "tsx scripts/ingest.ts",
+    "evaluate": "tsx scripts/evaluate.ts",
+    "graph": "tsx scripts/draw-graph.ts",
+    "models:sync": "tsx scripts/sync-models.ts",
+    "mcp": "tsx mcp-server/index.ts",
+    "mcp:start": "node dist/mcp-server/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.4.0",
+    "@langchain/anthropic": "^0.3.21",
+    "@langchain/core": "^0.3.51",
+    "@langchain/langgraph": "^0.2.74",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "dotenv": "^16.4.7",
+    "fastify": "^5.2.2",
+    "sharp": "^0.34.5",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
+  },
+  "optionalDependencies": {
+    "@img/sharp-darwin-arm64": "^0.34.5",
+    "@img/sharp-darwin-x64": "^0.34.5",
+    "@img/sharp-linux-arm64": "^0.34.5",
+    "@img/sharp-linux-x64": "^0.34.5",
+    "@rollup/rollup-darwin-arm64": "^4.69.2"
+  }
+}

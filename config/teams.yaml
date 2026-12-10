@@ -1,0 +1,8 @@
+# Document team tag in front matter: hr | finance | all
+teams:
+  hr:
+    allowed_tags: [hr, all]
+  finance:
+    allowed_tags: [finance, all]
+  general:
+    allowed_tags: [all]

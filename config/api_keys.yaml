@@ -1,0 +1,5 @@
+# Assignment test keys (team is resolved server-side only)
+keys:
+  hr_key: hr
+  finance_key: finance
+  general_key: general

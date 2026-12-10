@@ -1,0 +1,19 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DOCUMENTS_DIR: /app/documents
+      INDEX_PATH: /app/data/vector-index.json
+      API_KEYS_CONFIG: /app/config/api_keys.yaml
+      TEAMS_CONFIG: /app/config/teams.yaml
+      MODELS_DIR: /app/models
+    # The index is built into the image. To re-index edited documents without a rebuild,
+    # mount ./documents and run: docker compose exec api node dist/scripts/ingest.js
+    volumes:
+      - ./documents:/app/documents:ro
+      - ./config:/app/config:ro
